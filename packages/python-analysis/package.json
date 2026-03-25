@@ -44,7 +44,7 @@
     "js-yaml": "4.1.1",
     "minimatch": "10.1.1",
     "pip-requirements-js": "1.0.2",
-    "smol-toml": "1.5.2",
+    "smol-toml": "1.6.1",
     "zod": "3.22.4"
   },
   "devDependencies": {
